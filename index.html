@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS functions</title>
+</head>
+<body>
+
+    <script>
+        function add7(num) {
+            return num + 7;
+        }
+
+        console.log(add7(7))
+
+        function multiply(num1, num2) {
+            return num1 * num2;
+        }
+
+        console.log(multiply(7, 7))
+
+        function capitalize(name) {
+            let ans = name.charAt(0).toUpperCase() + name.slice(1);
+            return ans;
+        }
+
+        console.log(capitalize("amna"));
+
+
+        function lastLetter(lastLet) {
+            let ans = lastLet.at(-1);
+            return ans;
+        }
+
+        console.log(lastLetter("strawberry"));
+
+        let answer = parseInt(prompt("Please enter the required number to fizzBuzz up to: "));
+
+        for(let i=1; i<=answer; i++) {
+            if(i % 3 === 0 && i % 5 === 0) {
+                console.log("fizzBuzz");
+            } else if(i % 5 === 0) {
+                console.log("buzz")
+            } else if(i % 3 === 0 ) {
+                console.log("fizz")
+            }
+            else {
+                console.log(i);
+            }
+            
+            
+        }
+    </script>
+    
+</body>
+</html>
